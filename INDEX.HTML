@@ -3,19 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Loja Virtual</title>
+    <title>Loja Virtual De Eletrônicos</title>
 </head>
 <body>
     <header class="header">
  <h1>Minha Lojinha Virtual</h1>
  <ul>
-               <section id="home">
+
     <nav>
-   </section>
+            <li><a href="#home">Home</a></li>
             <li><a href="#produtos">Produtos</a></li>
             <li><a href="#contatos">Contatos</a></li>
         </ul>
     </nav>
+
+<section id="home"></section>
+
     </header>
     <h1>Categorias</h1>
     <h1>Eletrônicos</h1>
@@ -67,24 +70,68 @@
         <section class="products">
             <h2>Produtos em destaque</h2>
             <article class="products">
-        <h4> Samsung S24</h4>
-        <P>Desconto de 20%</P>
+        <h4> Samsung S26</h4>
+        <P>Desconto de 10%</P>
     </article>
+            <figure>
+        <img src="https://i.pinimg.com/736x/0f/2e/1d/0f2e1d66f9dbf28b49021b48c9ff45ca.jpg"
+        alt="Imagem de place holder 400 por 400"
+        width="500"
+        height="400"
+        loading="lazy">
+    </figure>
+     <figcaption>Imagem do Samsung S26</figcaption>
+
     <article class="products">
-        <h4>Fone Gamer</h4>
+        <h4>Iphone 17</h4>
         <P>Desconto de 5%</P>
     </article>
+        <figure>
+        <img src="https://i.pinimg.com/1200x/a4/1e/72/a41e727b3e1ce7b20f532aa8b47a2cd2.jpg"
+        alt="Imagem de place holder 400 por 400"
+        width="600"
+        height="400"
+        loading="lazy">
+    </figure>
+    <figcaption>Imagem do Iphone 17 </figcaption>
         </section>
     </main>
     <br>
     <br>
     <br>
     <br>
-        <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-        </ul>
-    </nav>
+
+
+
+
+    <section>
+        <form id="form-register">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <label for="input-name">Nome:</label>
+                <input type="text" id="input-name" name="nome" required minlength="3" placeholder="Nome Completo">
+                <label for="input-email">Email:</label>
+                <input type="email" id="input-email" name="email" required placeholder="exemplo@email.com">
+                <label for="input-password">Senha:</label>
+                <input type="password" id="input-password" name="password" required minlength="8" placeholder="Mínimo 8 caracteres">
+            </fieldset>
+
+            <fieldset>
+            <legend>Aceita Receber</legend>
+            <input type="checkbox" name="preferences" id="check-offers" value="offers">
+            <label for="check-offers">Ofertas</label>
+            <input type="checkbox" name="preferences" id="check-news" value="news">
+            <label for="check-news">Frete Grátis</label>
+            <input type="checkbox" name="preferences" id="check-news" value="news">
+            <label for="check-news">Cupom De Desconto</label>
+
+        </fieldset>
+        <button>
+            Enviar
+        </button>
+        </form>
+
+
    <section id="contatos">
     <p>Contato: +55 (21) 9 12345678</p>
    </section>
